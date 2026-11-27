@@ -1,0 +1,124 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="375"
+     viewBox="0 0 1200 375">
+
+    <defs>
+        <linearGradient id="background"
+                        x1="0%" y1="0%"
+                        x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#101010"/>
+            <stop offset="100%" stop-color="#252525"/>
+        </linearGradient>
+
+        <pattern id="grid"
+                 width="40"
+                 height="40"
+                 patternUnits="userSpaceOnUse">
+            <path d="M40 0 H0 V40"
+                  fill="none"
+                  stroke="#FFFFFF"
+                  stroke-opacity="0.045"/>
+        </pattern>
+    </defs>
+
+    <!-- Background -->
+    <rect width="1200"
+          height="375"
+          rx="12"
+          fill="url(#background)"/>
+
+    <rect width="1200"
+          height="375"
+          rx="12"
+          fill="url(#grid)"/>
+
+    <!-- Decorative lines -->
+    <g stroke="#FF781F"
+       stroke-width="22"
+       opacity="0.14">
+        <path d="M975 0 L1200 225"/>
+        <path d="M1040 0 L1200 160"/>
+        <path d="M1105 0 L1200 95"/>
+    </g>
+
+    <g stroke="#FF781F"
+       stroke-width="15"
+       opacity="0.22">
+        <path d="M0 270 L105 375"/>
+        <path d="M0 330 L45 375"/>
+    </g>
+
+    <!-- Corner details -->
+    <g fill="none"
+       stroke="#FF781F"
+       stroke-width="3">
+        <path d="M60 95 V40 H145"/>
+        <path d="M1055 335 H1140 V280"/>
+    </g>
+
+    <!-- Professional title -->
+    <text x="600"
+          y="65"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="19"
+          letter-spacing="6"
+          fill="#B5B5B5">
+        FULL STACK DEVELOPER
+    </text>
+
+    <!-- Brand -->
+    <text x="600"
+          y="165"
+          text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="90"
+          font-weight="900"
+          letter-spacing="10"
+          fill="#F5F5F5">
+        VandruGG
+    </text>
+
+    <!-- Accent -->
+    <rect x="525"
+          y="191"
+          width="150"
+          height="5"
+          rx="2"
+          fill="#FF781F"/>
+
+    <!-- Name -->
+    <text x="600"
+          y="239"
+          text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="29"
+          letter-spacing="5"
+          fill="#FF781F">
+        Andrés Galo
+    </text>
+
+    <!-- Tagline -->
+    <text x="600"
+          y="282"
+          text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="23"
+          fill="#F5F5F5">
+        Building software. Solving real problems.
+    </text>
+
+    <!-- Areas -->
+    <text x="600"
+          y="337"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="15"
+          letter-spacing="3"
+          fill="#AAAAAA">
+        FRONTEND / BACKEND / SOFTWARE ARCHITECTURE
+    </text>
+
+</svg>
